@@ -1,0 +1,5 @@
+{
+  "name": "Knowledge-Based QA Dataset Generator",
+  "description": "Generates a QA dataset by having an AI answer general-topic questions using the unique perspective, tone, and information from an uploaded text file. Configure batch size, parallel workers, and target count for large-scale data creation in ShareGPT format.",
+  "requestFramePermissions": []
+}
